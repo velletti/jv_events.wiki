@@ -1,0 +1,1 @@
+latest News: Release 0.1.5 - from branch events-dev - Available in TER: End of 2016
